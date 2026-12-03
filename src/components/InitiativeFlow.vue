@@ -1,6 +1,6 @@
 <template>
   <div class="sankey-chart-initiatives-flow" ref="chartWrapper">
-    <div class="o-grid chart-titles" style="">
+    <div class="o-grid chart-titles">
       <div class="o-grid__col u-4"> ODS </div>
       <div class="o-grid__col u-4"> META</div>
       <div class="o-grid__col u-4"> ETIQUETA </div>
@@ -533,17 +533,10 @@ function updateChart(from) {
 
 <style lang="scss">
 .sankey-chart-initiatives-flow {
-  .faded {
-  }
-
   .nodes text {
     font-size: 15px;
     font-weight: light;
     fill: #2d4252;
-  }
-
-  .nodes text {
-
   }
 
   .nodes text.layer-1 {

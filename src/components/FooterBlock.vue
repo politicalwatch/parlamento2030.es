@@ -151,5 +151,3 @@ const cookieClickedDecline = () => {
   });
 };
 </script>
-
-<style scoped lang="scss"></style>

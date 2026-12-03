@@ -163,5 +163,3 @@ onBeforeMount(() => {
   getDeputy();
 });
 </script>
-
-<style scoped lang="scss"></style>

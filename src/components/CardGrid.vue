@@ -51,7 +51,7 @@ const classes = computed(() => {
 
         @media (min-width: $sm) {
           height: 0;
-          padding-bottom: 33.33333%;
+          padding-bottom: 33.3333%;
           float: left;
           overflow: hidden;
         }

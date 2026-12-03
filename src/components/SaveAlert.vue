@@ -96,5 +96,3 @@ const saveAlert = async () => {
   }
 };
 </script>
-
-<style scoped lang="scss"></style>

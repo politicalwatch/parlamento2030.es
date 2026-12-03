@@ -134,5 +134,3 @@
 <script setup>
 import { TipiHeader } from '@politicalwatch/tipi-uikit';
 </script>
-
-<style scoped lang="scss"></style>
